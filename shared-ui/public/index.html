@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shared UI Components</title>
+</head>
+<body>
+  <div id="root">
+    <h1>Shared UI Components</h1>
+    <p>This module provides shared UI components for both React and Vue applications.</p>
+    <div>
+      <h2>Button Component Demo:</h2>
+      <div id="button-demo"></div>
+    </div>
+    <div>
+      <h2>Header Component Demo:</h2>
+      <div id="header-demo"></div>
+    </div>
+  </div>
+  <script>
+    // Simple demo script to show the components
+    window.addEventListener('load', () => {
+      // Demo for React Button
+      const buttonContainer = document.getElementById('button-demo');
+      const button = document.createElement('ui-button');
+      button.textContent = 'Demo Button';
+      button.setAttribute('variant', 'primary');
+      buttonContainer.appendChild(button);
+      
+      // Demo for React Header
+      const headerContainer = document.getElementById('header-demo');
+      const header = document.createElement('ui-header');
+      header.setAttribute('title', 'Demo Header');
+      headerContainer.appendChild(header);
+    });
+  </script>
+</body>
+</html>
